@@ -1,6 +1,6 @@
 {
   "name": "dsl-dicts",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Streaming parser for ABBYY Lingvo DSL dictionaries (.dsl, .dsl.dz) for Node.js and browsers: a lossless AST, plugins, JSONL export and a CLI.",
   "type": "module",
   "sideEffects": false,
@@ -85,7 +85,7 @@
     "playwright": "1.65.0",
     "publint": "0.3.25",
     "typescript": "7.0.2",
-    "vite": "8.3.6",
+    "vite": "8.3.7",
     "vitest": "5.1.0"
   }
 }

@@ -25,7 +25,7 @@ unclosed `[b]`, `DSL4202`):
 
 <!-- generated: jsonl-sample -->
 ```jsonl
-{"type":"header","format":"dsl-dicts/jsonl","formatVersion":1,"generator":{"name":"dsl-dicts","version":"2.0.0"},"astVersion":1,"plugin":{"name":"plain-text","version":"1.0.0"},"dictionary":{"name":"Tiny English-German","indexLanguage":"English","contentsLanguage":"German"},"decode":{"encoding":"utf-16le","source":"bom","compression":"none"}}
+{"type":"header","format":"dsl-dicts/jsonl","formatVersion":1,"generator":{"name":"dsl-dicts","version":"2.0.1"},"astVersion":1,"plugin":{"name":"plain-text","version":"1.0.0"},"dictionary":{"name":"Tiny English-German","indexLanguage":"English","contentsLanguage":"German"},"decode":{"encoding":"utf-16le","source":"bom","compression":"none"}}
 {"type":"entry","data":{"headwords":["cat"],"text":"Katze"}}
 {"type":"entry","data":{"headwords":["dog"],"text":"Hund"}}
 {"type":"summary","entries":2,"diagnostics":{"DSL4202":1}}
